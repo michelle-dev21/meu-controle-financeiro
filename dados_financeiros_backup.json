@@ -1,0 +1,57 @@
+{
+    "entradas": [
+        850.0,
+        {
+            "descricao": "1000",
+            "valor": 1000.0,
+            "data": "2026-12-14"
+        },
+        {
+            "descricao": "trabalho",
+            "valor": 1000.0,
+            "data": "2026-12-14"
+        },
+        {
+            "descricao": "4",
+            "valor": 5.0,
+            "data": "2026-12-14"
+        },
+        {
+            "descricao": "44",
+            "valor": 4.0,
+            "data": "2026-12-14"
+        },
+        {
+            "descricao": "Trabalho",
+            "origem": "Trabalho",
+            "valor": 100.0,
+            "data": "2026-12-14"
+        }
+    ],
+    "despesas": [
+        {
+            "descricao": "alimentação",
+            "valor": 100.0,
+            "categoria": "Alimentação",
+            "data": "2026-12-14"
+        },
+        {
+            "valor": 100.0,
+            "categoria": "Alimentação",
+            "data": "2026-12-14"
+        },
+        {
+            "descricao": "100",
+            "valor": 5.0,
+            "categoria": "Outros",
+            "data": "2026-12-14"
+        }
+    ],
+    "investimentos": [
+        {
+            "valor": 4.0,
+            "data": "2026-12-14"
+        }
+    ],
+    "meses_fechados": []
+}
